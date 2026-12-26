@@ -1,0 +1,20 @@
+tryhackx-avatars:
+  admin:
+    thumbs_inactive: "Thumb Sliders 已关闭，因此没有可以代替头像的内容。"
+    device_desktop: "在电脑上"
+    device_mobile: "在手机上"
+    help_desktop: "Thumb Sliders 和 Topic Rating 共用。"
+    help_mobile: "手机上没有头像时，标题有更多空间。"
+    mode_show: "显示头像"
+    mode_with_image: "主题有图片时隐藏"
+    mode_always: "显示任何缩略图时隐藏"
+    mode_hide: "从不显示"
+
+tryhackx-pills:
+  admin:
+    choose: "从列表中选择（{count}）"
+    close: "收起列表"
+    search: "搜索…"
+    chosen: "已选：{count}"
+    all: "全选"
+    none: "清除"

@@ -1,0 +1,20 @@
+tryhackx-avatars:
+  admin:
+    thumbs_inactive: "Thumb Sliders đang tắt nên không có gì thay cho ảnh đại diện."
+    device_desktop: "Trên máy tính"
+    device_mobile: "Trên điện thoại"
+    help_desktop: "Dùng chung cho Thumb Sliders và Topic Rating."
+    help_mobile: "Không có ảnh đại diện, điện thoại có thêm chỗ cho tiêu đề."
+    mode_show: "Hiện ảnh đại diện"
+    mode_with_image: "Ẩn khi chủ đề có ảnh"
+    mode_always: "Ẩn khi có bất kỳ ảnh thu nhỏ nào"
+    mode_hide: "Không bao giờ hiện"
+
+tryhackx-pills:
+  admin:
+    choose: "Chọn từ danh sách ({count})"
+    close: "Thu gọn danh sách"
+    search: "Tìm…"
+    chosen: "Đã chọn: {count}"
+    all: "Chọn tất cả"
+    none: "Xóa"
