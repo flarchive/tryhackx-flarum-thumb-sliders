@@ -1,0 +1,11 @@
+tryhackx-avatars:
+  admin:
+    thumbs_inactive: "Thumb Sliders выключен, поэтому заменить аватар нечем."
+    device_desktop: "На компьютере"
+    device_mobile: "На телефоне"
+    help_desktop: "Общее для Thumb Sliders и Topic Rating."
+    help_mobile: "Без аватаров на телефоне больше места для заголовков."
+    mode_show: "Показывать аватар"
+    mode_with_image: "Скрывать, когда в теме есть изображение"
+    mode_always: "Скрывать, когда показана любая миниатюра"
+    mode_hide: "Никогда не показывать"

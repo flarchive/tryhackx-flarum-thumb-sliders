@@ -1,0 +1,11 @@
+tryhackx-avatars:
+  admin:
+    thumbs_inactive: "Thumb Sliders is off, so there is nothing to replace the avatar with."
+    device_desktop: "On a computer"
+    device_mobile: "On a phone"
+    help_desktop: "Shared by Thumb Sliders and Topic Rating."
+    help_mobile: "Without avatars a phone has more room for titles."
+    mode_show: "Show the avatar"
+    mode_with_image: "Hide it when the topic has an image"
+    mode_always: "Hide it when any thumbnail is shown"
+    mode_hide: "Never show it"

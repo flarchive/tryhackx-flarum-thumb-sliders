@@ -1,0 +1,213 @@
+// Shared file: identical copy in flarum-thumb-sliders and flarum-topic-rating.
+.DiscussionListItem-content--restructured {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 6px 12px 6px;
+
+  > .DiscussionListItem-thumb {
+    flex: 0 0 auto;
+
+    &:empty,
+    &:has(> .ThumbSlider--probing) {
+      display: none;
+    }
+  }
+
+  &.DiscussionListItem-content--avatar-with_image:has(.ThumbSlider--ready) > .DiscussionListItem-author,
+  &.DiscussionListItem-content--avatar-always:has(.ThumbSlider--ready, .ThumbSlider--fallback) > .DiscussionListItem-author {
+    display: none;
+  }
+
+  &:not(.DiscussionListItem-content--avatar-show) > .DiscussionListItem-author .DiscussionListItem-badges {
+    display: none;
+  }
+
+  .DiscussionListItem-title > .DiscussionListItem-badges {
+    position: static;
+    width: auto;
+    margin: 0;
+    margin-inline-end: 6px;
+    vertical-align: middle;
+
+    .Badge {
+      .Badge--size(18px);
+      margin-inline-start: -6px;
+      box-shadow: none;
+    }
+  }
+
+  > .DiscussionListItem-author {
+    flex: 0 0 auto;
+    margin: 0;
+  }
+
+  > .DiscussionListItem-main {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .DiscussionListItem-info .item-excerpt {
+    margin-inline-end: 0;
+  }
+
+  > .DiscussionListItem-meta {
+    flex: 0 0 auto;
+    max-width: 18%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 4px;
+    text-align: end;
+    white-space: nowrap;
+  }
+
+  .DiscussionListItem-meta-item {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    line-height: 1.2;
+    color: var(--muted-color);
+  }
+
+  .DiscussionListItem-meta-item--stat,
+  .DiscussionListItem-meta-item--views {
+    .DiscussionListItem-stats-item,
+    > span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: auto;
+      margin: 0;
+      padding: 0;
+      background: none;
+      border-radius: 0;
+      color: inherit;
+      font-size: inherit;
+    }
+
+    .icon,
+    .DiscussionListItem-stats-item-icon,
+    i {
+      width: 16px;
+      margin: 0;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    .icon:not(._checkmark),
+    i:not(._checkmark) {
+      display: inline-block;
+    }
+
+    .DiscussionListItem-count ._checkmark {
+      display: none;
+    }
+
+    @media (any-hover: hover) {
+      .DiscussionListItem-count:hover ._checkmark,
+      .DiscussionListItem-count:focus-visible ._checkmark {
+        display: inline-block;
+      }
+      .DiscussionListItem-count:hover ._comment,
+      .DiscussionListItem-count:focus-visible ._comment {
+        display: none;
+      }
+    }
+  }
+
+  .DiscussionListItem-meta-item--rating .StarRating {
+    flex-direction: row;
+  }
+
+  .DiscussionListItem-meta-item--tags {
+    .TagsLabel {
+      margin: 0;
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 4px 6px;
+    }
+  }
+}
+
+@media @phone {
+  .DiscussionListItem-content--restructured {
+    gap: 8px;
+    padding: 10px 6px 10px 6px;
+
+    .ThumbSlider {
+      width: var(--thumb-width-phone, 56px) !important;
+    }
+
+    .DiscussionListItem-main {
+      padding-inline-end: 0;
+    }
+
+    .DiscussionListItem-meta {
+      gap: 3px;
+    }
+
+    .DiscussionListItem-meta-item {
+      font-size: 11px;
+    }
+
+    .DiscussionListItem-author .Avatar {
+      .Avatar--size(30px);
+    }
+
+    .DiscussionListItem-mobileTags {
+      margin-top: 5px;
+      font-size: 11px;
+
+      .TagsLabel {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 6px;
+        margin: 0;
+      }
+    }
+  }
+}
+
+@media @tablet-up {
+  .IndexPage,
+  .UserPage,
+  .DiscussionList--floatingTags {
+    .DiscussionListItem-content--restructured .DiscussionListItem-title {
+      margin-inline-end: 32px;
+    }
+  }
+
+  .DiscussionListItem-content--restructured > .DiscussionListItem-meta {
+    margin-inline-end: 28px;
+  }
+
+  .DiscussionListPane .DiscussionListItem:has(> .DiscussionListItem-content--restructured) {
+    padding-inline: 0;
+  }
+
+  .DiscussionListPane .DiscussionListItem-content--restructured {
+    padding-inline-start: 12px;
+
+    .ThumbSlider {
+      width: 56px !important;
+    }
+    > .DiscussionListItem-meta {
+      margin-inline-end: 0;
+    }
+    .DiscussionListItem-meta-item--tags {
+      display: none;
+    }
+  }
+
+  .DiscussionListItem:has(> .DiscussionListItem-content--restructured) {
+    padding-inline: 12px;
+  }
+}
