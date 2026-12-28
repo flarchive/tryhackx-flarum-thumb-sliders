@@ -1,0 +1,20 @@
+tryhackx-avatars:
+  admin:
+    thumbs_inactive: "Thumb Sliders jest wyłączone, więc nie ma czym zastąpić awatara."
+    device_desktop: "Na komputerze"
+    device_mobile: "Na telefonie"
+    help_desktop: "Wspólne dla Thumb Sliders i Topic Rating."
+    help_mobile: "Bez awatarów na telefonie jest więcej miejsca na tytuły."
+    mode_show: "Pokazuj awatar"
+    mode_with_image: "Schowaj, gdy temat ma obraz"
+    mode_always: "Schowaj, gdy jest jakakolwiek miniatura"
+    mode_hide: "Nigdy nie pokazuj"
+
+tryhackx-pills:
+  admin:
+    choose: "Wybierz z listy ({count})"
+    close: "Zwiń listę"
+    search: "Szukaj…"
+    chosen: "Wybrane: {count}"
+    all: "Wybierz wszystkie"
+    none: "Wyczyść"

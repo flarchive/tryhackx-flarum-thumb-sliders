@@ -1,0 +1,93 @@
+{
+    "name": "tryhackx/flarum-thumb-sliders",
+    "description": "Thumbnails of topics in the Flarum discussion list: a slider of the images from the first post, a poster view and small copies made on your own server.",
+    "keywords": [
+        "flarum",
+        "extension",
+        "thumbnails",
+        "slider",
+        "posters",
+        "images"
+    ],
+    "type": "flarum-extension",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "TryHackX",
+            "email": "contact@tryhackx.org",
+            "homepage": "https://github.com/TryHackX"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/TryHackX/flarum-thumb-sliders/issues",
+        "source": "https://github.com/TryHackX/flarum-thumb-sliders"
+    },
+    "funding": [
+        {
+            "type": "other",
+            "url": "https://github.com/TryHackX/flarum-thumb-sliders#support-the-project"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "flarum/core": "^2.1"
+    },
+    "require-dev": {
+        "flarum/bbcode": "^2.0",
+        "flarum/tags": "^2.0",
+        "flarum/testing": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TryHackX\\ThumbSliders\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "Thumb Sliders",
+            "category": "feature",
+            "icon": {
+                "name": "fas fa-images",
+                "color": "#ffffff",
+                "backgroundColor": "#e74c3c"
+            },
+            "optional-dependencies": [
+                "fof/upload"
+            ]
+        },
+        "flarum-cli": {
+            "modules": {
+                "admin": true,
+                "forum": true,
+                "js": true,
+                "jsCommon": false,
+                "css": true
+            }
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "autoload-dev": {
+        "psr-4": {
+            "TryHackX\\ThumbSliders\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": [
+            "@test:unit",
+            "@test:integration"
+        ],
+        "test:unit": "phpunit -c tests/phpunit.unit.xml",
+        "test:integration": "phpunit -c tests/phpunit.integration.xml",
+        "test:setup": "@php tests/integration/setup.php"
+    },
+    "scripts-descriptions": {
+        "test": "Runs all tests.",
+        "test:unit": "Runs all unit tests.",
+        "test:integration": "Runs all integration tests.",
+        "test:setup": "Sets up a database for use with integration tests. Execute this only once."
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

@@ -1,0 +1,20 @@
+tryhackx-avatars:
+  admin:
+    thumbs_inactive: "Thumb Sliders está desactivado, así que no hay nada que sustituya al avatar."
+    device_desktop: "En el ordenador"
+    device_mobile: "En el móvil"
+    help_desktop: "Común para Thumb Sliders y Topic Rating."
+    help_mobile: "Sin avatares, el móvil tiene más sitio para los títulos."
+    mode_show: "Mostrar el avatar"
+    mode_with_image: "Ocultarlo cuando el tema tiene una imagen"
+    mode_always: "Ocultarlo cuando se muestra cualquier miniatura"
+    mode_hide: "No mostrarlo nunca"
+
+tryhackx-pills:
+  admin:
+    choose: "Elegir de la lista ({count})"
+    close: "Plegar la lista"
+    search: "Buscar…"
+    chosen: "Elegidos: {count}"
+    all: "Elegir todo"
+    none: "Vaciar"

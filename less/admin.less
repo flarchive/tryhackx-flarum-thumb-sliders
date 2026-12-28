@@ -1,0 +1,159 @@
+@import 'pills.less';
+@import 'tabs.less';
+
+.ThumbSliders-fallback {
+  align-items: stretch;
+  max-width: none;
+
+  &-upload {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+  }
+
+  &-error {
+    margin: 8px 0;
+    color: var(--alert-error-bg, #d83e3e);
+  }
+
+  &-files {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  &-file {
+    position: relative;
+    border: 2px solid transparent;
+    border-radius: var(--border-radius);
+
+    &.is-chosen {
+      border-color: var(--primary-color);
+    }
+  }
+
+  &-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: ~'2 / 3';
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: var(--border-radius);
+    background: var(--control-bg);
+    cursor: pointer;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &-delete {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+
+    &:hover,
+    &:focus-visible {
+      background: var(--alert-error-bg, #d83e3e);
+    }
+  }
+}
+
+.ThumbSliders-dead {
+  align-items: stretch;
+  max-width: none;
+
+  &-list {
+    margin: 8px 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      align-items: center;
+      gap: 4px 12px;
+      padding: 8px 0;
+      border-top: 1px solid var(--control-bg);
+    }
+
+    a {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .helpText {
+      margin: 0;
+    }
+
+    @media @phone {
+      li {
+        grid-template-columns: minmax(0, 1fr) auto;
+      }
+
+      a {
+        grid-column: ~'1 / -1';
+      }
+    }
+  }
+}
+
+.ThumbSliders-support {
+  align-self: flex-start;
+  width: auto;
+
+  .Button-icon {
+    color: #e74c3c;
+  }
+}
+
+.tryhackx-thumb-sliders-Page .AdminPage-settingsForm--sectioned {
+  max-width: none;
+
+  .SettingsSection:has(.ThumbSliders-fallback) {
+    --settings-section-body-max-width: 1500px;
+  }
+
+  @media (min-width: 1400px) {
+    > .Form-body {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 48px;
+      align-items: start;
+    }
+
+    > .Form-body > .SettingsSection:first-child:nth-last-child(2) {
+      grid-column: ~'1 / -1';
+    }
+
+    > .Form-body > .SettingsSection {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    > .Form-body > .Form-controls {
+      grid-column: ~'1 / -1';
+    }
+  }
+
+  @media (min-width: 1900px) {
+    > .Form-body:has(> .SettingsSection:nth-child(3)) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+}
